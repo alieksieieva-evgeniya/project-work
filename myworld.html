@@ -6,37 +6,60 @@
     <title>Захоплення</title>
     <style>
         body {
-            background-color: #8b5e63;
-            margin: 0;
-            padding: 25px 15px;
+            background-color: #ffffff;
+            margin: 15px;
             font-family: Arial, sans-serif;
             color: #111111;
         }
-
-        .wrapper {
+        
+        .bar-table {
+            width: 100%;
             max-width: 780px;
             margin: 0 auto;
+            border-collapse: collapse;
+            background-color: #a66368;
+        }
+
+        .bar-table td {
+            border: 2px solid #222222;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .header-cell {
+            padding: 18px;
+            font-size: 28px;
+        }
+
+        .footer-cell {
+            padding: 12px;
+            font-size: 16px;
+        }
+        .wrapper {
+            max-width: 780px;
+            margin: 15px auto;
             background-color: #9c6e73;
+            border: 2px solid #222222;
             padding: 24px;
             box-sizing: border-box;
         }
-
-        table {
+        .content-table {
             width: 100%;
             border-collapse: collapse;
         }
 
-        td {
+        .content-table td {
             width: 50%;
             padding: 18px;
             vertical-align: middle;
         }
 
-        td img {
+        .content-table img {
             width: 100%;
             height: 230px;
             object-fit: cover;
             display: block;
+            border: 1.5px solid #222222;
         }
 
         .title {
@@ -53,7 +76,7 @@
         }
 
         @media (max-width: 600px) {
-            td {
+            .content-table td {
                 display: block;
                 width: 100%;
                 padding: 12px 0;
@@ -63,40 +86,52 @@
     </style>
 </head>
 <body>
-
+    <table class="bar-table">
+        <tr>
+            <td class="header-cell">Портфоліо</td>
+        </tr>
+    </table>
     <div class="wrapper">
-        <table>
-            <tr>
-                <td>
-                    <img src="IMG_4891.jpeg">
-                </td>
-                <td>
-                    <h2 class="title">Відео ігри</h2>
-                    <p class="text-line">Моїм найбільшим захопленням є відеоігри. Я велика фанатка Всесвіту японских ігр-трилерів Danganronpa ще змалечку.</p>
-                    <p class="text-line">Моя улюблена героїня зображена на фото. Вперше побачивши її в 10 років, я поступово перейняла від неї деякі риси характеру на поведінки. </p>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <h2 class="title">Колекціонування та музика</h2>
-                    <p class="text-line">Я прихильниця к-поп музики, і багато її фанатів збирають альбоми та фотокартки виконавців. На фото зображена частина моєї колекції.</p>
-                    <p class="text-line"> Я надаю перевагу сильним або сумним за свучанням пісням. Пісня мого сердця: idle-change ; idle-put it straight; idle-dark (x-file)/               </td>
-                <td>
-                    <img src="IMG_4890.jpeg">
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <img src="IMG_4889.jpeg">
-                </td>
-                <td>
-                    <h2 class="title">Перегляд дорам</h2>
-                    <p class="text-line">Також у вільний час я люблю дивитись японські або корейські дорами. Мій улюблений жанр - трилери. </p>
-                    <p class="text-line">Моєю найулюбленішою дорамою є "Weak hero", в ній же я вперше побачила свого улюбленого актора Чха Уміна. Надзвичайно раджу її не тільки підліткам, а й дорослим. Історія точно зачепить кожного і знайдеться персонаж на будь-який смак.</p>
-                </td>
-            </tr>
+        <table class="content-table">
+            <tbody>
+                <tr>
+                    <td>
+                        <img src="photo1.jpg" alt="Відео ігри">
+                    </td>
+                    <td>
+                        <h2 class="title">Відео ігри</h2>
+                        <p class="text-line">Моїм найбільшим захопленням є відеоігри. Я велика фанатка Всесвіту японских ігр-трилерів Danganronpa ще змалечку.</p>
+                        <p class="text-line">Моя улюблена героїня зображена на фото. Вперше побачивши її в 10 років, я поступово перейняла від неї деякі риси характеру на поведінки.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <h2 class="title">Колекціонування та музика</h2>
+                        <p class="text-line">Я прихильниця к-поп музики, і багато її фанатів збирають альбоми та фотокартки виконавців. На фото зображена частина моєї колекції.</p>
+                        <p class="text-line">Я надаю перевагу сильним або сумним за свучанням пісням. Пісня мого сердця: idle-change ; idle-put it straight; idle-dark (x-file)</p>
+                    </td>
+                    <td>
+                        <img src="photo2.jpg" alt="Колекціонування та музика">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="photo3.jpg" alt="Перегляд дорам">
+                    </td>
+                    <td>
+                        <h2 class="title">Перегляд дорам</h2>
+                        <p class="text-line">Також у вільний час я люблю дивитись японські або корейські дорами. Мій улюблений жанр - трилери.</p>
+                        <p class="text-line">Моєю найулюбленішою дорамою є "Weak hero", в ній же я вперше побачила свого улюбленого актора Чха Уміна. Надзвичайно раджу її не тільки підліткам, а й дорослим. Історія точно зачепить кожного і знайдеться персонаж на будь-який смак.</p>
+                    </td>
+                </tr>
+            </tbody>
         </table>
     </div>
+    <table class="bar-table">
+        <tr>
+            <td class="footer-cell">Дата оновлення: 09.12.2026</td>
+        </tr>
+    </table>
 
 </body>
 </html>
